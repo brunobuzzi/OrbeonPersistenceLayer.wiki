@@ -1,4 +1,3 @@
-**Access ../orbeon/fr/**<br>
 When access to **http:/myIpAddress:port/orbeon/fr/** the following Service is called: <br>
 **Service Type: get<br>**
 **Servide Output: application/xml<br>**
