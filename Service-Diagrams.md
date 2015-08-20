@@ -15,7 +15,7 @@ Here the services are categorized in two different ways. By Functionallity insid
 * [Attach a file to a Form] (https://github.com/brunobuzzi/OrbeonPersistenceLayer/wiki/Attach-a-file-to-a-Form)
 
 **Diagrams by REST Action**
-* PUT Services
-* GET Services
-* POST Services
-* DELETE Services
+* [PUT Services] (https://github.com/brunobuzzi/OrbeonPersistenceLayer/wiki/PUT-Services)
+* [GET Services] (https://github.com/brunobuzzi/OrbeonPersistenceLayer/wiki/GET-Services)
+* [POST Services] (https://github.com/brunobuzzi/OrbeonPersistenceLayer/wiki/POST-Services)
+* [DELETE Services] (https://github.com/brunobuzzi/OrbeonPersistenceLayer/wiki/DELETE-Services)
