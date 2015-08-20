@@ -3,5 +3,5 @@ When access to **http://myIpAddress:port/orbeon/fr/{app}/{form-name}/summary** t
 **Service Output: application/xml<br>**
 **Service Path: /search/{app}/{form-name}<br>**
 <br><br>
-![](https://processmetamodel.files.wordpress.com/2015/08/form-summary.jpg)
+![](https://processmetamodel.files.wordpress.com/2015/08/form-summary1.jpg)
 Output Example:
