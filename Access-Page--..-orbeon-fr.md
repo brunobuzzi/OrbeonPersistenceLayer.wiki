@@ -1,8 +1,7 @@
-**Access ../orbeon/fr/**
-
-Service Type: get
-Servide Output: application/xml
-Service Path: /form
+**Access ../orbeon/fr/**<br>
+Service Type: get<br>
+Servide Output: application/xml<br>
+Service Path: /form<br>
 
 Output Example:
 `<forms>
