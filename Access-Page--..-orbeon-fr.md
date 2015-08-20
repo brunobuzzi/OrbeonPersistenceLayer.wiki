@@ -1,7 +1,7 @@
 When access to **http:/myIpAddress:port/orbeon/fr/** the following Service is called: <br>
-<div style="background-color: #FFFF6C;">**Service Type: get<br>**
+**Service Type: get<br>**
 **Servide Output: application/xml<br>**
-**Service Path: /form<br>**</div>
+**Service Path: /form<br>**
 ![](https://processmetamodel.files.wordpress.com/2015/08/service-form-runner.jpg)
 Output Example:
 `<forms>
