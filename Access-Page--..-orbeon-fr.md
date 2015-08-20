@@ -1,7 +1,7 @@
 **Access ../orbeon/fr/**
-<get>
+`<get>
 <produces: application/xml>
-<path: /form>
+<path: /form>`
 
 Output Example:
 `<forms>
