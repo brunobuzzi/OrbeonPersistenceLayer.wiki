@@ -1,9 +1,10 @@
 **Access ../orbeon/fr/**
 <get>
-<produces: 'application/xml'>
-<path: '/form'>
+<produces: application/xml>
+<path: /form>
 
 Output Example:
+
 `<forms>
 	<form>
 		<application-name>msp</application-name>
