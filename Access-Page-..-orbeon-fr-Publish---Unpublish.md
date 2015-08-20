@@ -1,7 +1,7 @@
 Access Page ../orbeon/fr/ and Publish or Unpublish a Form Definition<br>
 When Publish or Unpublish a Form Definition from **http://myIpAddress:port/orbeon/fr/** the following Service is called: <br>
-Service Type: put<br>
-Service Path: /crud/{app}/{form-name}/form/form.xhtml<br>
+**Service Type: put<br>**
+**Service Path: /crud/{app}/{form-name}/form/form.xhtml<br>**
 
 The service change the node [available] of the latest form definition named {form-name} in the Orbeon Application {app}<br>
 To Publish `<available>true</available>`<br>
