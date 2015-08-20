@@ -4,3 +4,5 @@ The Documentation in this **Wiki** is about the **REST Services** implmenentatio
 
 The following diagrams are just to get a general idea how to implement a Orbeon Persistence Layer. There are NOT detailed implementation diagrams. The purpose is to list the services that Orbeon call in for each functionallity not to show the internals of the GemStone/S implmentation (for this you can download the code). <br> 
 [Service Diagrams](https://github.com/brunobuzzi/OrbeonPersistenceLayer/wiki/Service-Diagrams)
+
+[Service Methods](https://github.com/brunobuzzi/OrbeonPersistenceLayer/wiki/Service-Methods)
