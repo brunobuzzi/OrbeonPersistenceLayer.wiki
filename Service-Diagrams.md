@@ -2,7 +2,7 @@ Service Diagrams
 Here the services are categorized in two different ways. By Functionallity inside Orbeon and by REST action.
 
 **Diagrams By Functionallity**
-* [Access Page ../orbeon/fr] (https://github.com/brunobuzzi/OrbeonPersistenceLayer/wiki/Access-Page--..-orbeon-fr--)
+* [Access Page ../orbeon/fr] (https://github.com/brunobuzzi/OrbeonPersistenceLayer/wiki/Access-Page--..-orbeon-fr)
 * [Access Builder Summary] (https://github.com/brunobuzzi/OrbeonPersistenceLayer/wiki/Access-Builder-Summary)
 * [Access Forms Summary] (https://github.com/brunobuzzi/OrbeonPersistenceLayer/wiki/Access-Forms-Summary)
 * [Save Form Definition in Orbeon Builder] (https://github.com/brunobuzzi/OrbeonPersistenceLayer/wiki/Save-Form-Definition-in-Orbeon-Builder)
