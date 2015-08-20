@@ -5,4 +5,5 @@ When Publish or Unpublish a Form Definition from **http://myIpAddress:port/orbeo
 The service change the node [available] of the latest form definition named {form-name} in the Orbeon Application {app}<br>
 To Publish `<available>true</available>`<br>
 To Unpublish `<available>false</available>`<br>
-The node `<available>` is inside the node `<metadata>`
+The node `<available>` is inside the node `<metadata>`<br>
+![](https://processmetamodel.files.wordpress.com/2015/08/service-form-runner-publish.jpg)
