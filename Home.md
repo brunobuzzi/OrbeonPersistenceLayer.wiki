@@ -6,5 +6,5 @@ The following diagrams are just to get a general idea how to implement a Orbeon 
 The following Diagrams are grouped by Orbeon functionality.<br>
 [Service Diagrams](https://github.com/brunobuzzi/OrbeonPersistenceLayer/wiki/Service-Diagrams)
 
-The following link show all services that MUST be implemented for a complete Orbeon Persistence Layer. You will notice that various services can be implemented a one because of it's service path. But at implementation level we choose to split them by funcionality.<br>
+The following link show all services that MUST be implemented for a complete Orbeon Persistence Layer. You will notice that various services can be implemented as one because of it's service path. But at implementation level we choose to split them by funcionality not by path.<br>
 [Service Methods](https://github.com/brunobuzzi/OrbeonPersistenceLayer/wiki/Service-Methods)
