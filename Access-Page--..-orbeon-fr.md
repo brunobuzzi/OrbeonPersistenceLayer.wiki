@@ -2,7 +2,7 @@ When access to **http:/myIpAddress:port/orbeon/fr/** the following Service is ca
 **Service Type: get<br>**
 **Servide Output: application/xml<br>**
 **Service Path: /form<br>**
-
+![](https://processmetamodel.files.wordpress.com/2015/08/service-form-runner.jpg)
 Output Example:
 `<forms>
    <form>
