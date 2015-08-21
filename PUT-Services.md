@@ -7,6 +7,7 @@ duplicateFormDefinitionNewId: id
 	<put>
 	<produces: 'application/xml'>
 	<path: '/crud/orbeon/builder/data/{1}/data.xml'>
+```
 
 duplicateFormInstance: formName app: app newId: id
 	"This method is called by Orbeon when a user click 'Send' in a Form Instance page"
