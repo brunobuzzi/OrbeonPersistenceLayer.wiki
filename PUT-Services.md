@@ -1,11 +1,11 @@
 **PUT Services**
 
-```duplicateFormDefinitionNewId: id<br>
-	"This method is called by Orbeon when a user click 'Send' in a Form Instance page"<br>
-	| orbeonInstance |<br>
-	[put]<br>
-	[produces: 'application/xml']<br>
-	[path: '/crud/orbeon/builder/data/{1}/data.xml']<br><br>```
+```duplicateFormDefinitionNewId: id
+	"This method is called by Orbeon when a user click 'Send' in a Form Instance page"
+	| orbeonInstance |
+	<put>
+	<produces: 'application/xml'>
+	<path: '/crud/orbeon/builder/data/{1}/data.xml'><br><br>```
 
 duplicateFormInstance: formName app: app newId: id<br>
 	"This method is called by Orbeon when a user click 'Send' in a Form Instance page"<br>
