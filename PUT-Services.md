@@ -1,6 +1,7 @@
 **PUT Services**
 
-```duplicateFormDefinitionNewId: id
+```smalltalk
+duplicateFormDefinitionNewId: id
 	"This method is called by Orbeon when a user click 'Send' in a Form Instance page"
 	| orbeonInstance |
 	<put>
