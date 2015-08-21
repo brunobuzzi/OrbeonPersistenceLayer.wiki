@@ -1,4 +1,4 @@
-**PUT Services**<br>
+**PUT Services** (methods 11)<br><br>
 Methods to duplicate Forms (2 methods):
 ```smalltalk
 duplicateFormDefinitionNewId: id
