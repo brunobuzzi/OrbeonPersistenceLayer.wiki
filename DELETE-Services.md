@@ -1,4 +1,4 @@
-**DELETE Services**(methods 3)<br>
+**DELETE Services** (methods 3)<br>
 
 ```smalltalk
 deleteFormDefinitionWithId: id
