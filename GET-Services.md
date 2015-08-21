@@ -1,4 +1,4 @@
-**GET Services** (9 methods)<br>
+**GET Services** (methods 9)<br>
 ```smalltalk
 
 getDefinitionForFormInstanceWithId: id form: form app: app
