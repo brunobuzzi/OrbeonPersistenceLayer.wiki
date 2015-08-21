@@ -1,7 +1,6 @@
 **PUT Services**
-
+Methods to duplicate Forms:
 ```smalltalk
-WAOrbeonPersistenceApiService
 duplicateFormDefinitionNewId: id
 "This method is called by Orbeon when a user click 'Send' in a Form Instance page"
 	| orbeonInstance |
@@ -9,14 +8,15 @@ duplicateFormDefinitionNewId: id
 	<produces: 'application/xml'>
 	<path: '/crud/orbeon/builder/data/{1}/data.xml'>
 
-WAOrbeonPersistenceApiService
 duplicateFormInstance: formName app: app newId: id
 "This method is called by Orbeon when a user click 'Send' in a Form Instance page"
 	| orbeonInstance |
 	<put>
 	<produces: 'application/xml'>
 	<path: '/crud/{2}/{1}/data/{3}/data.xml'>
-
+```
+Methods to Publish Forms:
+```smalltalk
 publishFormDefinition: formName app: app withId: documentId
 "This method is called by Orbeon when a Form Definition has been published with form name <formName> in application <app> with form id <documentId>"
 	| orbeonDefinition headerVersion currentVersion |
@@ -24,6 +24,13 @@ publishFormDefinition: formName app: app withId: documentId
 	<consumes: 'application/xml'>
 	<path: '/crud/{2}/{1}/form/form.xhtml?document={3}'>
 
+unpublishFormDefinition: formName app: app
+"This method is called by Orbeon when a Form Definition has been unpublished with form name <formName> in application <app>"
+	<put>
+	<path: '/crud/{2}/{1}/form/form.xhtml'>
+```
+Methods for Attachments Operations:
+```smalltalk
 receiveAndPublishFileFor: formName app: app documentId: documentId fileId: fileId
 "This service receives a file with id <fileId> uploaded into the Form Definition with id <definitionId>"
 	| gsFile |
@@ -47,7 +54,9 @@ receiveAndSaveFileForInstance: formName app: app definitionId: definitionId file
 	| stream gsFile |
 	<put>
 	<path: '/crud/{2}/{1}/data/{3}/{4}?valid={5}'>
-
+```
+Methods to Save Forms:
+```smalltalk
 saveDraftFormInstance: formName app: app withId: id valid: aBoolean
 "This method is called by Orbeon when a user click 'Send' in a Form Instance page"
 	| orbeonDraft |
@@ -68,9 +77,4 @@ A Form Definition has been saved "
 	| orbeonData |
 	<put>
 	<path: '/crud/orbeon/builder/data/{1}/data.xml/?valid={2}'>
-
-unpublishFormDefinition: formName app: app
-"This method is called by Orbeon when a Form Definition has been unpublished with form name <formName> in application <app>"
-	<put>
-	<path: '/crud/{2}/{1}/form/form.xhtml'>
 ```
