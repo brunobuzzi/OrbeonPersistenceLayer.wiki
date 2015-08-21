@@ -2,7 +2,7 @@
 
 ```smalltalk
 deleteFormDefinitionWithId: id
-"This method is called by Orbeon when a user click 'Send' in a Form Instance page"
+"This method is called by Orbeon when a user click -Send- in a Form Instance page"
 	| orbeonInstance |
 	<delete>
 	<path: '/crud/orbeon/builder/data/{1}/data.xml'>
@@ -17,7 +17,7 @@ deleteFormDraft: formName app: app withId: id
 
 ```smaltalk
 deleteFormInstance: formName app: app withId: id
-"This method is called by Orbeon when a user click 'Send' in a Form Instance page"
+"This method is called by Orbeon when a user click -Send- in a Form Instance page"
 	| orbeonInstance |
 	<delete>
 	<path: '/crud/{2}/{1}/data/{3}/data.xml'>
