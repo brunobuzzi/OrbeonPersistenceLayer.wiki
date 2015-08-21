@@ -1,6 +1,7 @@
 **PUT Services**
 
 ```smalltalk
+WAOrbeonPersistenceApiService
 duplicateFormDefinitionNewId: id
 "This method is called by Orbeon when a user click 'Send' in a Form Instance page"
 	| orbeonInstance |
@@ -8,7 +9,7 @@ duplicateFormDefinitionNewId: id
 	<produces: 'application/xml'>
 	<path: '/crud/orbeon/builder/data/{1}/data.xml'>
 
-
+WAOrbeonPersistenceApiService
 duplicateFormInstance: formName app: app newId: id
 "This method is called by Orbeon when a user click 'Send' in a Form Instance page"
 	| orbeonInstance |
