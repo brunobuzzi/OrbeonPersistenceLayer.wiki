@@ -1,5 +1,5 @@
-**PUT Services**
-Methods to duplicate Forms:
+**PUT Services**<br>
+Methods to duplicate Forms (2 methods):
 ```smalltalk
 duplicateFormDefinitionNewId: id
 "This method is called by Orbeon when a user click 'Send' in a Form Instance page"
@@ -15,7 +15,7 @@ duplicateFormInstance: formName app: app newId: id
 	<produces: 'application/xml'>
 	<path: '/crud/{2}/{1}/data/{3}/data.xml'>
 ```
-Methods to Publish Forms:
+Methods to Publish Forms (2 methods):
 ```smalltalk
 publishFormDefinition: formName app: app withId: documentId
 "This method is called by Orbeon when a Form Definition has been published with form name <formName> in application <app> with form id <documentId>"
@@ -29,7 +29,7 @@ unpublishFormDefinition: formName app: app
 	<put>
 	<path: '/crud/{2}/{1}/form/form.xhtml'>
 ```
-Methods for Attachments Operations:
+Methods for Attachments Operations (4 methods):
 ```smalltalk
 receiveAndPublishFileFor: formName app: app documentId: documentId fileId: fileId
 "This service receives a file with id <fileId> uploaded into the Form Definition with id <definitionId>"
@@ -55,7 +55,7 @@ receiveAndSaveFileForInstance: formName app: app definitionId: definitionId file
 	<put>
 	<path: '/crud/{2}/{1}/data/{3}/{4}?valid={5}'>
 ```
-Methods to Save Forms:
+Methods to Save Forms (3 methods):
 ```smalltalk
 saveDraftFormInstance: formName app: app withId: id valid: aBoolean
 "This method is called by Orbeon when a user click 'Send' in a Form Instance page"
