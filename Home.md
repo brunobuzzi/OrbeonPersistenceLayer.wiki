@@ -11,5 +11,6 @@ The following link show all services that MUST be implemented for a complete Orb
 [Service Methods](https://github.com/brunobuzzi/OrbeonPersistenceLayer/wiki/Service-Methods)
 <br><br>
 **Performance and Architecture**<br>
-(coming soon)
+(coming soon)<br>
 **Install GemStone/S**<br>
+[GemStone/S installation instructions here] (https://github.com/dalehenrich/gsDevKitHome)
