@@ -3,7 +3,7 @@ Note: this wiki is still in beta version (not finished and updated).<br><br>
 
 The Documentation in this **Wiki** is about the **REST Services** implmenentation in **GemStone/S** and is **NOT** an official documentation of Orbeon Persistence Layer. The official Documentation of Orbeon Persistence Layer can be found [here](http://wiki.orbeon.com/forms/doc/developer-guide/form-runner/persistence-api).
 
-The following diagrams are just to get a general idea how to implement an Orbeon Persistence Layer. There are NOT detailed implementation diagrams. The purpose is to list the services that Orbeon call in for each functionallity not to show the internals of the GemStone/S implmentation (for this you can download the code). <br><br>
+The following diagrams are just to get a general idea how to implement an Orbeon Persistence Layer. There are NOT detailed implementation diagrams. The purpose is to list the services that Orbeon call for each functionallity not to show the internals of the GemStone/S implmentation (for this you can download the code). <br><br>
 The following Diagrams are grouped by Orbeon functionality.<br>
 [Service Diagrams](https://github.com/brunobuzzi/OrbeonPersistenceLayer/wiki/Service-Diagrams)
 
