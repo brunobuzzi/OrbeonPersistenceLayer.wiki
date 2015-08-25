@@ -10,5 +10,6 @@ The following Diagrams are grouped by Orbeon functionality.<br>
 The following link show all services that MUST be implemented for a complete Orbeon Persistence Layer. You will notice that various services can be implemented as one because of it's service path. But at implementation level we choose to split them by funcionality not by path.<br>
 [Service Methods](https://github.com/brunobuzzi/OrbeonPersistenceLayer/wiki/Service-Methods)
 <br><br>
-**Performance and Architecture**
+**Performance and Architecture**<br>
 (coming soon)
+**Install GemStone/S**<br>
