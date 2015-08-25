@@ -13,4 +13,5 @@ The following link show all services that MUST be implemented for a complete Orb
 **Performance and Architecture**<br>
 (coming soon)<br>
 **Install GemStone/S**<br>
-[GemStone/S installation instructions here] (https://github.com/dalehenrich/gsDevKitHome)
+[GemStone/S installation instructions here] (https://github.com/dalehenrich/gsDevKitHome)<br><br>
+**Install Orbeon Persistence Layer for GemStone/S**<br>
