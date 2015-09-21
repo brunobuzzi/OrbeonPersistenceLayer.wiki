@@ -15,4 +15,4 @@ The following link show all services that MUST be implemented for a complete Orb
 **Install GemStone/S**<br>
 [GemStone/S installation instructions here] (https://github.com/dalehenrich/gsDevKitHome)<br><br>
 **Install Orbeon Persistence Layer for GemStone/S**<br>
-The packages are going to be availabe here on Github (coming soon) and in the Squeak Source repository (http://ss3.gemtalksystems.com/).<br>
+The packages are going to be availabe here on Github (coming soon) as a regular Git project and in Squeak Source repository (http://ss3.gemtalksystems.com/ss/OrbeonBridge/) as Monticello packages.<br>
