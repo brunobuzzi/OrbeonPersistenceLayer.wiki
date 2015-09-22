@@ -14,11 +14,11 @@ The following link show all services that MUST be implemented for a complete Orb
 <u>Deferred Processing</u><br>
 When a form is saved a complex object structure is created from the original XML posted by Orbeon. The creation of the complex object structure can be executed on demand or can be deferred to be processed later. By default all processing is on demand. The configuration is applied on Form Definition this make it very flexible. Some forms can be processed on demand and others have a deferred strategy.<br>
 ```smalltalk
-"Set a deferred processing strategy for form named <newCustomer> in application <customer>"
+"Set a Deferred Processing Strategy for form named <newCustomer> in application <customer>"
 OrbeonApiConfiguration default 
 setDeferredProcessingFor: 'newCustomer' in: 'customer'.
 
-"Set a deferred processing strategy for form named <newAccount> in application <customer>"
+"Set an On Demand Processing Strategy for form named <newAccount> in application <customer>"
 OrbeonApiConfiguration default 
 setOnDemandProcessingFor: 'newAccount' in: 'customer'.
 ```
