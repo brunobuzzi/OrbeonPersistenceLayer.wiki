@@ -16,9 +16,9 @@ When a form is saved a complex object structure is created from the original XML
 <u>Path for Attachments</u><br>
 All attachments are stored in Linux hard drive. The path for each Form Definition is configurable where all forms have the same basic path.<br>
 <u>Search Types</u><br>
-(coming soon)<br>
+When searching by more than one field Orbeon by default perform and AND search. This is configurable by Form Definition and two search types are available AND and OR<br>
 <u>Forms Audit</u><br>
-By default Audit is disable for all forms. When enabled each time a form is modified a copy of the old form is stored in the Audit Storage. This is also configurable by Form Definition.<br><br>
+By default Audit is disable for all forms. When enabled each time a form is saved a copy of the old form is stored in the Audit Storage. This is also configurable by Form Definition.<br><br>
 **Performance and Architecture**<br>
 (coming soon)<br><br>
 **Install GemStone/S**<br>
