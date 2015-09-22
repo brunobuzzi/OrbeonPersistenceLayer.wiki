@@ -12,12 +12,12 @@ The following link show all services that MUST be implemented for a complete Orb
 <br><br>
 **Optional Configurations**<br>
 <u>Deferred Processing</u><br>
-When a form is saved a complex object structure is created from the original XML posted by Orbeon. The creation of the complex object structure can be executed on demand or can be deferred to be processed later. <br> By default all processing is on demand. The configuration is applied on Form Definition this make it very flexible. Some forms can be processed on demand and others have a deferred strategy.<br>
-Path for Attachments<br>
+When a form is saved a complex object structure is created from the original XML posted by Orbeon. The creation of the complex object structure can be executed on demand or can be deferred to be processed later. By default all processing is on demand. The configuration is applied on Form Definition this make it very flexible. Some forms can be processed on demand and others have a deferred strategy.<br>
+<u>Path for Attachments</u><br>
 All attachments are stored in Linux hard drive. The path for each Form Definition is configurable where all forms have the same basic path.<br>
-Search Types<br>
+<u>Search Types</u><br>
 (coming soon)<br>
-Forms Audit<br>
+<u>Forms Audit</u><br>
 By default Audit is disable for all forms. When enabled each time a form is modified a copy of the old form is stored in the Audit Storage. This is also configurable by Form Definition.<br>
 **Performance and Architecture**<br>
 (coming soon)<br>
