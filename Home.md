@@ -64,6 +64,15 @@ enableInstanceAuditFor: 'newCustomer' in: 'customers'.
 "Disable audit for instances of form named <newCustomer> in application <customers>"
 OrbeonApiConfiguration default 
 disableInstanceAuditFor: 'newCustomer' in: 'customers'.
+
+"Enable audit for definition named <newCustomer> in application <customers>"
+OrbeonApiConfiguration default 
+enableDefinitionAuditFor: 'newCustomer' in: 'customers'.
+
+"Disable audit for definition named <newCustomer> in application <customers>"
+OrbeonApiConfiguration default 
+disableDefinitionAuditFor: 'newCustomer' in: 'customers'.
+
 ```
 <br><br>
 **Performance and Architecture**<br>
