@@ -23,7 +23,17 @@ OrbeonApiConfiguration default
 setOnDemandProcessingFor: 'newAccount' in: 'customer'.
 ```
 <u>Path for Attachments</u><br>
-All attachments are stored in Linux hard drive. The path for each Form Definition is configurable where all forms have the same basic path.<br>
+All attachments are stored in Linux hard drive. The path for each Form Definition is configurable where all forms have the same directory substructure.<br>
+basePath/temp<br>
+basePath/drafts<br>
+basePath/instances<br>
+basePath/definitions/published<br>
+basePath/definitions/saved<br>
+```smalltalk
+"To set the path </home/myFormsRepository/> for form named <newCustomer> in application <customer>"
+OrbeonApiConfiguration default 
+setPath: '/home/myFormsRepository/' for: 'newCustomer' in: 'customer'.
+```
 <u>Search Types</u><br>
 When searching by more than one field Orbeon by default perform and AND search. This is configurable by Form Definition and two search types are available AND and OR<br>
 <u>Forms Audit</u><br>
