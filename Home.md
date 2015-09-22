@@ -18,9 +18,9 @@ All attachments are stored in Linux hard drive. The path for each Form Definitio
 <u>Search Types</u><br>
 (coming soon)<br>
 <u>Forms Audit</u><br>
-By default Audit is disable for all forms. When enabled each time a form is modified a copy of the old form is stored in the Audit Storage. This is also configurable by Form Definition.<br>
+By default Audit is disable for all forms. When enabled each time a form is modified a copy of the old form is stored in the Audit Storage. This is also configurable by Form Definition.<br><br>
 **Performance and Architecture**<br>
-(coming soon)<br>
+(coming soon)<br><br>
 **Install GemStone/S**<br>
 [GemStone/S installation instructions here] (https://github.com/dalehenrich/gsDevKitHome)<br><br>
 **Install Orbeon Persistence Layer for GemStone/S**<br>
