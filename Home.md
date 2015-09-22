@@ -55,6 +55,14 @@ enableDraftAuditFor: 'newCustomer' in: 'customers'.
 "Disable audit for drafts of form named <newCustomer> in application <customers>"
 OrbeonApiConfiguration default 
 disableDraftAuditFor: 'newCustomer' in: 'customers'.
+
+"Enable audit for instances of form named <newCustomer> in application <customers>"
+OrbeonApiConfiguration default 
+enableInstanceAuditFor: 'newCustomer' in: 'customers'.
+
+"Disable audit for instances of form named <newCustomer> in application <customers>"
+OrbeonApiConfiguration default 
+disableInstanceAuditFor: 'newCustomer' in: 'customers'.
 ```
 <br><br>
 **Performance and Architecture**<br>
