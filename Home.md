@@ -10,7 +10,7 @@ The following Diagrams are grouped by Orbeon functionality.<br>
 The following link show all services that MUST be implemented for a complete Orbeon Persistence Layer. You will notice that various services can be implemented as one because of it's service path. But at implementation level we choose to split them by funcionality not by path.<br>
 [Service Methods](https://github.com/brunobuzzi/OrbeonPersistenceLayer/wiki/Service-Methods)
 <br><br>
-**Optional Configurations**<br>
+**Persistence Configuration Options**<br>
 <u>Deferred Processing</u><br>
 When a form is saved a complex object structure is created from the original XML posted by Orbeon. The creation of the complex object structure can be executed on demand or can be deferred to be processed later. By default all processing is on demand. The configuration is applied on Form Definition this make it very flexible. Some forms can be processed on demand and others have a deferred strategy.<br>
 ```smalltalk
@@ -35,9 +35,28 @@ OrbeonApiConfiguration default
 setPath: '/home/myFormsRepository/' for: 'newCustomer' in: 'customer'.
 ```
 <u>Search Types</u><br>
-When searching by more than one field Orbeon by default perform and AND search. This is configurable by Form Definition and two search types are available AND and OR<br>
+When searching by more than one field Orbeon by default perform and AND search. This is configurable by Form Definition and two search types are available AND and OR. With AND all conditions must be met to produce a match. With OR any condition met produce a match<br>
+```smalltalk
+"Set an AND search type for form named <> in application <>"
+OrbeonApiConfiguration default 
+setAndTypeSearchFor: 'newCustomer' in: 'customers'.
+
+"Set an OR search type for form named <newCustomer> in application <customers>"
+OrbeonApiConfiguration default 
+setOrTypeSearchFor: 'newCustomer' in: 'customers'.
+```
 <u>Forms Audit</u><br>
-By default Audit is disable for all forms. When enabled each time a form is saved a copy of the old form is stored in the Audit Storage. This is also configurable by Form Definition.<br><br>
+By default Audit is disable for all forms. When enabled each time a form is saved a copy of the old form is stored in the Audit Storage. This is also configurable by Form Definition.
+```smalltalk
+"Enable audit for drafts of form named <newCustomer> in application <customers>"
+OrbeonApiConfiguration default 
+enableDraftAuditFor: 'newCustomer' in: 'customers'.
+
+"Disable audit for drafts of form named <newCustomer> in application <customers>"
+OrbeonApiConfiguration default 
+disableDraftAuditFor: 'newCustomer' in: 'customers'.
+```
+<br><br>
 **Performance and Architecture**<br>
 (coming soon)<br><br>
 **Install GemStone/S**<br>
