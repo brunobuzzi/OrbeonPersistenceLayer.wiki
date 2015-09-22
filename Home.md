@@ -12,7 +12,7 @@ The following link show all services that MUST be implemented for a complete Orb
 <br><br>
 **Persistence Layer Configuration Options**<br>
 There are a lof of options that can be configured in this persistence layer such as: deferred processing, path for attachments, search type and audit options.<br>
-Go to>>[Options Description](https://github.com/brunobuzzi/OrbeonPersistenceLayer/wiki/Persistence-Layer-Configuration-Options)
+[Options Description here](https://github.com/brunobuzzi/OrbeonPersistenceLayer/wiki/Persistence-Layer-Configuration-Options)
 <br><br>
 **Performance and Architecture**<br>
 (coming soon)<br><br>
