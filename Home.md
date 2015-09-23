@@ -25,7 +25,7 @@ The packages are going to be availabe here on Github (coming soon) as a regular 
 **Install using Squeak Source repository**<br>
 Execute the following code inside GemStone/S in order.<br>
 Upgrade Grease framework to the last version:
-```smaltalk
+```smalltalk
 "Upgrading to the last version of <GsUpgrader-Core>"
 Gofer new
   package: 'GsUpgrader-Core';
@@ -34,7 +34,7 @@ Gofer new
 (Smalltalk at: #GsUpgrader) upgradeGrease.
 ```
 Install Seaside Web and Rest Server:
-```smaltalk
+```smalltalk
 "Installing SEASIDE 3.1 (the REST and Web server)"
 GsDeployer deploy: [
   Metacello new
