@@ -67,7 +67,7 @@ To change the default attachment path evaluate:
 OrbeonApiConfiguration default baseAttachmentPath: 'myPathHere'
 ```
 You have to create the subdirectories as above.<br>
-In Orbeon in <u>properties-local.xml</u> file add:
+In Orbeon in <u>properties-local.xml</u> file add (change the ip address to suit your needs):
 ```xml
 <property as="xs:string" name="oxf.fr.persistence.provider.*.*.*" value="gemstone"/>
 <property as="xs:anyURI" name="oxf.fr.persistence.gemstone.uri" value="http://192.168.29.133:8888/orbeon-gemstone-api"/>
@@ -82,7 +82,7 @@ In a GemStone/S session evaluate the following to start the REST server:
   on: AlmostOutOfMemory enable
   do: [:ex | ex error: ex description]. 
 ```
-If you have any question about Orbeon:
+If you have any question about Orbeon:<br>
 http://discuss.orbeon.com/
-If you have any question about GemStone/S:
+If you have any question about GemStone/S:<br>
 http://forum.world.st/GLASS-f1460844.html
