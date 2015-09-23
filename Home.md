@@ -54,11 +54,16 @@ Gofer new
 WAAdmin register: WAOrbeonPersistenceLayer at: 'orbeon-gemstone-api'.
 OrbeonApplication initializeAllCache.
 ```
-By default the attachment path is '/opt/orbeon-files/' in this directory execute:
-sudo mkdir temp
-sudo mkdir drafts
-sudo mkdir instances
-sudo mkdir definitions
-cd definitions/
-sudo mkdir saved
-sudo mkdir published
+By default the attachment path is '/opt/orbeon-files/' in this directory execute:<br>
+sudo mkdir temp<br>
+sudo mkdir drafts<br>
+sudo mkdir instances<br>
+sudo mkdir definitions<br>
+cd definitions/<br>
+sudo mkdir saved<br>
+sudo mkdir published<br>
+To change the default attachment path evaluate:
+```smalltalk
+OrbeonApiConfiguration default baseAttachmentPath: 'myPathHere'
+```
+You have to create the subdirectories as above.
