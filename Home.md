@@ -67,3 +67,12 @@ To change the default attachment path evaluate:
 OrbeonApiConfiguration default baseAttachmentPath: 'myPathHere'
 ```
 You have to create the subdirectories as above.
+In Orbeon in properties-local.xml file add:
+```xml
+<property as="xs:string" name="oxf.fr.persistence.provider.*.*.*" value="gemstone"/>
+<property as="xs:anyURI" name="oxf.fr.persistence.gemstone.uri" value="http://192.168.29.133:8888/orbeon-gemstone-api"/>
+<property as="xs:boolean" name="oxf.fr.persistence.gemstone.versioning" value="true"/>
+<property as="xs:boolean" name="oxf.fr.persistence.gemstone.permissions" value="true"/>
+<property as="xs:boolean" name="oxf.fr.persistence.gemstone.autosave" value="true"/> 
+```
+
