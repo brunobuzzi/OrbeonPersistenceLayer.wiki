@@ -66,8 +66,8 @@ To change the default attachment path evaluate:
 ```smalltalk
 OrbeonApiConfiguration default baseAttachmentPath: 'myPathHere'
 ```
-You have to create the subdirectories as above.
-In Orbeon in properties-local.xml file add:
+You have to create the subdirectories as above.<br>
+In Orbeon in <u>properties-local.xml<u> file add:
 ```xml
 <property as="xs:string" name="oxf.fr.persistence.provider.*.*.*" value="gemstone"/>
 <property as="xs:anyURI" name="oxf.fr.persistence.gemstone.uri" value="http://192.168.29.133:8888/orbeon-gemstone-api"/>
@@ -75,4 +75,10 @@ In Orbeon in properties-local.xml file add:
 <property as="xs:boolean" name="oxf.fr.persistence.gemstone.permissions" value="true"/>
 <property as="xs:boolean" name="oxf.fr.persistence.gemstone.autosave" value="true"/> 
 ```
-
+In a GemStone/S session evaluate the following to start the REST server:
+```smalltalk
+"Start the Zinc server to start the REST services"
+[WAGsZincAdaptor startOn: 8888]
+  on: AlmostOutOfMemory enable
+  do: [:ex | ex error: ex description]. 
+```
