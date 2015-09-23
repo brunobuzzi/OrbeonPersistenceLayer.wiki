@@ -23,4 +23,42 @@ The packages are going to be availabe here on Github (coming soon) as a regular 
 **Install using Git repository**<br>
 
 **Install using Squeak Source repository**<br>
-
+Execute the following code inside GemStone/S in order.<br>
+Upgrade Grease framework to the last version:
+```smaltalk
+"Upgrading to the last version of <GsUpgrader-Core>"
+Gofer new
+  package: 'GsUpgrader-Core';
+  url: 'http://ss3.gemtalksystems.com/ss/gsUpgrader';
+  load.
+(Smalltalk at: #GsUpgrader) upgradeGrease.
+```
+Install Seaside Web and Rest Server:
+```smaltalk
+"Installing SEASIDE 3.1 (the REST and Web server)"
+GsDeployer deploy: [
+  Metacello new
+    baseline: 'Seaside3';
+    repository: 'github://GsDevKit/Seaside31:gs_master/repository';
+    onLock: [:ex | ex honor];
+    load: 'CI' ].
+```
+Install the Persistence Layer for GemStone/S:
+```smalltalk
+"Installing the Orbeon Persistence Layer"
+Gofer new
+    url: 'http://ss3.gemtalksystems.com/ss/OrbeonBridge';
+    package: 'ConfigurationOfOrbeonPersistenceAPI';
+    load.
+((Smalltalk at: #ConfigurationOfOrbeonPersistenceAPI) project version: '0.100') load.
+WAAdmin register: WAOrbeonPersistenceLayer at: 'orbeon-gemstone-api'.
+OrbeonApplication initializeAllCache.
+```
+By default the attachment path is '/opt/orbeon-files/' in this directory execute:
+sudo mkdir temp
+sudo mkdir drafts
+sudo mkdir instances
+sudo mkdir definitions
+cd definitions/
+sudo mkdir saved
+sudo mkdir published
