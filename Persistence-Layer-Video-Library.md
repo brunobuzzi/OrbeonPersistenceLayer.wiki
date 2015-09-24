@@ -8,5 +8,5 @@ GemStone/S 3.2.1 on Ubuntu<br>
 
 **Testing Orbeon Persistence Layer for GemStone/S<br>**
 In this video we test the persistence layer creating a new Form Definition in Orbeon and two instances of the Form.<br>
-The with Jade client we inspect the Objects in GemStone/S server.
+The with Jade client we inspect the Objects in GemStone/S server.<br>
 [Click for the video Here](https://youtu.be/CXuSWPy2SYw)
