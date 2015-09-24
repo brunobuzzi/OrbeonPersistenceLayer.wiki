@@ -19,7 +19,7 @@ There are a lof of options that can be configured in this persistence layer such
 **Install GemStone/S**<br>
 [GemStone/S installation instructions here] (https://github.com/dalehenrich/gsDevKitHome)<br><br>
 **Install Orbeon Persistence Layer for GemStone/S**<br>
-[See the video library for here] (https://github.com/brunobuzzi/OrbeonPersistenceLayer/wiki/Persistence-Layer-Videos)
+[See the video library for here] (https://github.com/brunobuzzi/OrbeonPersistenceLayer/wiki/Persistence-Layer-Videos)<br>
 The packages are going to be availabe here on Github (coming soon) as a regular Git project and in Squeak Source repository (http://ss3.gemtalksystems.com/ss/OrbeonBridge/) as Monticello packages.<br><br>
 **Install using Git repository** (coming soon)<br>
 
