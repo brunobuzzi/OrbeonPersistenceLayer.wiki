@@ -77,9 +77,11 @@ In Orbeon in <u>properties-local.xml</u> file add:<br>
 <property as="xs:boolean" name="oxf.fr.persistence.gemstone.permissions" value="true"/>
 <property as="xs:boolean" name="oxf.fr.persistence.gemstone.autosave" value="true"/> 
 ```
-In a GemStone/S session evaluate the following to start the REST server:
+In a GemStone/S session evaluate the following to register the services and start the REST server:
 ```smalltalk
-"Start the Zinc server to start the REST services"
+"Register the services -this is execute only one time-"
+WAAdmin register: WAOrbeonPersistenceLayer at: 'orbeon-gemstone-api'.
+"Start the Zinc server to start the REST services -can be executed multiple time (to restart for example)-"
 [WAGsZincAdaptor startOn: 8888]
   on: AlmostOutOfMemory enable
   do: [:ex | ex error: ex description]. 
