@@ -81,7 +81,8 @@ In a GemStone/S session evaluate the following to register the services and star
 ```smalltalk
 "Register the services -this is execute only one time-"
 WAAdmin register: WAOrbeonPersistenceLayer at: 'orbeon-gemstone-api'.
-"Start the Zinc server to start the REST services -can be executed multiple time (to restart for example)-"
+"Start the Zinc server to start the REST services"
+"When shutdown/restart the server/application must be executed again"
 [WAGsZincAdaptor startOn: 8888]
   on: AlmostOutOfMemory enable
   do: [:ex | ex error: ex description]. 
