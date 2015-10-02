@@ -4,7 +4,8 @@ When access to **http:/myIpAddress:port/orbeon/fr/** the following Service is ca
 **Service Path: /form<br>**
 ![](https://processmetamodel.files.wordpress.com/2015/08/service-form-runner.jpg)
 Output Example:
-`<forms>
+```xml
+<forms>
    <form>
       <application-name>providers</application-name>
       <form-name>new-provider</form-name>
@@ -21,5 +22,6 @@ Output Example:
        <last-modified-time>2015-08-19T13:35:57.0700</last-modified-time>
        <available>true</available>
     </form>
-</forms>`
+</forms>
+```
 
