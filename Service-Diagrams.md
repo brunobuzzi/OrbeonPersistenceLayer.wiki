@@ -1,4 +1,3 @@
-**Service Diagrams**<br>
 Here the services are categorized in two different ways. By Functionallity inside Orbeon and by REST action.
 
 **Diagrams By Functionallity**
