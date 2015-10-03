@@ -8,7 +8,7 @@ Orbeon Input in request body (generic Summary without search):
 <?xml version="1.0" encoding="UTF-8"?>
 <search>
 	<query/>
-	<query control="input" html-label="false" match="substring" name="nombre" path="section-1[1]/nombre[1]" search-field="true" summary-field="true" type="xs:string"/>
+	<query control="input" html-label="false" match="substring" name="completeName" path="section-1[1]/completeName[1]" search-field="true" summary-field="true" type="xs:string"/>
 	<page-size>10</page-size>
 	<page-number>1</page-number>
 	<lang>en</lang>
