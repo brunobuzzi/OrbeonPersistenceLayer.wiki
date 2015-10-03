@@ -57,6 +57,13 @@ sendFileForDefinitionWithId: definitionId fileId: fileId
 	<produces: 'application/octet-stream'>
 	<path: '/crud/orbeon/builder/data/{1}/{2}'>
 
+sendFileForDraft: formName app: app definitionId: definitionId fileId: fileId
+	"This service is called when rendering the Draft of the form in Form Instance page"
+	| contents gsFile |
+	<get>
+	<produces: 'application/octet-stream'>
+	<path: '/crud/{2}/{1}/draft/{3}/{4}'>
+
 sendFileForInstance: formName app: app definitionId: definitionId fileId: fileId
 "This service is called when inside a Form Instance we want to download the Attachments "
 	| contents gsFile |
