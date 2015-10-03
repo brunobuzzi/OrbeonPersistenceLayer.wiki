@@ -3,12 +3,23 @@ When access to **http://myIpAddress:port/orbeon/fr/{app}/{form-name}/summary** t
 **Service Output: application/xml<br>**
 **Service Path: /search/{app}/{form-name}<br>**
 ![](https://processmetamodel.files.wordpress.com/2015/08/form-summary1.jpg)
-Orbeon Input in request body:
+Orbeon Input in request body (generic Summary without search):
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <search>
 	<query/>
 	<query control="input" html-label="false" match="substring" name="nombre" path="section-1[1]/nombre[1]" search-field="true" summary-field="true" type="xs:string"/>
+	<page-size>10</page-size>
+	<page-number>1</page-number>
+	<lang>en</lang>
+</search>
+```
+Orbeon Input in request body (Summary with field search):
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<search>
+	<query/>
+	<query control="input" html-label="false" match="substring" name="nombre" path="section-1[1]/nombre[1]" search-field="true" summary-field="true" type="xs:string">John Smith</query>
 	<page-size>10</page-size>
 	<page-number>1</page-number>
 	<lang>en</lang>
