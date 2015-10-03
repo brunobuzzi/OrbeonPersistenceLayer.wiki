@@ -1,4 +1,4 @@
-Here the services are categorized in two different ways. By Functionallity inside Orbeon and by REST action.
+Here the services are categorized by Orbeon Functionallity and Links.
 
 **Diagrams By Functionallity**
 * [Access Page ../orbeon/fr] (https://github.com/brunobuzzi/OrbeonPersistenceLayer/wiki/Access-Page--..-orbeon-fr)
