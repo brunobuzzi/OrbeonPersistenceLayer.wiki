@@ -1,2 +1,2 @@
 The user access to ../new page and this form has one draft. Orbeon is going to ask the user if he wants to open the saved draft or open a form from scratch.<br>
-![](https://processmetamodel.files.wordpress.com/2015/10/new-1-with-autosave.jpg)
+![](https://processmetamodel.files.wordpress.com/2015/10/new-1-with-autosave1.jpg)
