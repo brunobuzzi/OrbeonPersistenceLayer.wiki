@@ -14,4 +14,4 @@ Service 3<br>
 **Service Type: put<br>**
 **Service Path: /crud/{app}/{form-name}/data/{document-id}/data.xml?valid={aBoolean}<br>**
 
-![](https://processmetamodel.files.wordpress.com/2015/08/view-edit-form.jpg)
+![](https://processmetamodel.files.wordpress.com/2015/08/edit-form-02.jpg)
