@@ -9,4 +9,4 @@ Service 2<br>
 **Service Type: put<br>**
 **Service Consumes: application/xml<br>**
 **Service Path: /crud/{app}/{form-name}/form/form.xhtml?document={document-id}<br>**
-![](https://processmetamodel.files.wordpress.com/2015/08/publish-form-definition.jpg)
+![](https://processmetamodel.files.wordpress.com/2015/08/publish.jpg)
