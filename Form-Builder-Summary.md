@@ -4,7 +4,7 @@ When access to **http://myIpAddress:port/orbeon/fr/orbeon/builder/summary** the 
 **Service Path: /search/orbeon/builder<br>**
 <br><br>
 ![](https://processmetamodel.files.wordpress.com/2015/08/builder-summary.jpg)
-Output Example:
+Persistence Layer Output Example:
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <documents xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:f="http//www.orbeon.com/function" xmlns:frf="java:org.orbeon.oxf.fr.FormRunner" xmlns:odt="http://orbeon.org/oxf/xml/datatypes" xmlns:oxf="http://www.orbeon.com/oxf/processors" xmlns:p="http://www.orbeon.com/oxf/pipeline" xmlns:saxon="http://saxon.sf.net/" xmlns:sql="http://orbeon.org/oxf/xml/sql" xmlns:xf="http://www.w3.org/2002/xforms" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xpl="java:org.orbeon.oxf.pipeline.api.FunctionLibrary" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xxf="http://orbeon.org/oxf/xml/xforms" search-total="9" total="9">
