@@ -1,7 +1,7 @@
 Here the services are categorized by Orbeon Functionallity and Links.
 
 **Diagrams By Functionallity**
-* [Access Page ../orbeon/fr] (Access-Page--..-orbeon-fr)
+* [Access to Form Runner Home] (Access-to-Form-Runner-Home)
 * [Access Page ../orbeon/fr - Publish or Unpublish Forms] (Access-Page-..-orbeon-fr-Publish---Unpublish)
 * [Access Builder Summary] (Access-Builder-Summary)
 * [Access Forms Summary] (Access-Forms-Summary)
