@@ -2,7 +2,7 @@ Here the services are categorized by Orbeon Functionallity and Links.
 
 **Diagrams By Functionallity**
 * [Access to Form Runner Home] (Access-to-Form-Runner-Home)
-* [Access Page ../orbeon/fr - Publish or Unpublish Forms] (Access-Page-..-orbeon-fr-Publish---Unpublish)
+* [Publish or Unpublish Forms in Form Runner Home page] (Publish-and-Unpublish-forms-in-Form-Runner-Home-page)
 * [Access Builder Summary] (Access-Builder-Summary)
 * [Access Forms Summary] (Access-Forms-Summary)
 * [Save Form Definition in Orbeon Builder] (Save-Form-Definition-in-Orbeon-Builder)
