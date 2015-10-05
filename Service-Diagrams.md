@@ -1,7 +1,7 @@
 Here the services are categorized by Orbeon Functionallity and Links.
 
 **Diagrams By Functionallity**
-* [Form Runner Home] (Access-to-Form-Runner-Home)
+* [Form Runner Home] (Form-Runner-Home)
 * [Publish or Unpublish Forms in Form Runner Home page] (Publish-and-Unpublish-forms-in-Form-Runner-Home-page)
 * [Form Builder Summary] (Form-Builder-Summary)
 * [Form Summary] (Access-Forms-Summary)
