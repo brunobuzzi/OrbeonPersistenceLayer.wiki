@@ -1,8 +1,6 @@
 ![](https://processmetamodel.files.wordpress.com/2015/10/form-summary.jpg)
-When access to **http://myIpAddress:port/orbeon/fr/{app}/{form-name}/summary** the following service is called:<br>
-**Service Type: post <br>**
-**Service Output: application/xml<br>**
-**Service Path: /search/{app}/{form-name}<br>**
+Access to **http://myIpAddress:port/orbeon/fr/{app}/{form-name}/summary** <br>
+This page display all form instances of a give form definition and application.
 ![](https://processmetamodel.files.wordpress.com/2015/08/form-summary1.jpg)
 Orbeon Input in request body (generic Summary without search):
 ```xml
