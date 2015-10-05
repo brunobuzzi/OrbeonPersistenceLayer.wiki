@@ -1,8 +1,6 @@
 ![](https://processmetamodel.files.wordpress.com/2015/10/builder-summary.jpg)
-When access to **http://myIpAddress:port/orbeon/fr/orbeon/builder/summary** the following service is called:<br>
-**Service Type: post <br>**
-**Service Output: application/xml<br>**
-**Service Path: /search/orbeon/builder<br>**
+Access to **http://myIpAddress:port/orbeon/fr/orbeon/builder/summary** the following service is called:<br>
+This page display all available form definitions for the current user.
 <br><br>
 ![](https://processmetamodel.files.wordpress.com/2015/08/builder-summary.jpg)
 Orbeon request body (generic Summary -without search-):
