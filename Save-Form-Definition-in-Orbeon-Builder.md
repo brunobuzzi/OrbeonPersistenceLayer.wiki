@@ -1,5 +1,5 @@
 ![](https://processmetamodel.files.wordpress.com/2015/10/builder-save-publish.jpg)
-This is service is called when a Form Definition is Saved inside the Orbeon Form Builder<br>
+This is service is called when a Form Definition is Saved inside the Orbeon Form Builder.<br>
 The form is save in the storage but it not has been published. It is available in the Form Builder Summary<br>
 
 ![](https://processmetamodel.files.wordpress.com/2015/08/save-form-definition.jpg)
