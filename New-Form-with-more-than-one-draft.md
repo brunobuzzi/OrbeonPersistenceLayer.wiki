@@ -10,6 +10,17 @@ Orbeon request body of First Post:
     <lang>en</lang>
 </search>
 ```
+Persistence Layer answer to first Post:
+```xml
+<documents page-size="10" search-total="2" total="2">
+	<document created="2015-10-05T11:56:28.0700" draft="true" last-modified="2015-10-05T12:03:17.0700" name="2ddf095783da337a03c42a3522e9a25c618d5a22" operations="create read update delete ">
+		<details/>
+	</document>
+	<document created="2015-10-05T12:33:26.0700" draft="true" last-modified="2015-10-05T12:33:26.0700" name="53625f2bccf4f2e399dddddd700e5456ea4c8129" operations="create read update delete ">
+		<details/>
+	</document>
+</documents>
+```
 Orbeon request body of Second Post:
 ```xml
 <search>
@@ -20,4 +31,19 @@ Orbeon request body of Second Post:
     <page-number>1</page-number>
     <lang>en</lang>
 </search>
+```
+Persistence Layer answer to second Post:
+```xml
+<documents page-size="10" search-total="2" total="2">
+	<document created="2015-10-05T11:56:28.0700" draft="true" last-modified="2015-10-05T12:03:17.0700" name="2ddf095783da337a03c42a3522e9a25c618d5a22" operations="create read update delete ">
+		<details>
+			<detail>alberto</detail>
+		</details>
+	</document>
+	<document created="2015-10-05T12:33:26.0700" draft="true" last-modified="2015-10-05T12:33:26.0700" name="53625f2bccf4f2e399dddddd700e5456ea4c8129" operations="create read update delete ">
+		<details>
+			<detail>pedro</detail>
+		</details>
+	</document>
+</documents>
 ```
