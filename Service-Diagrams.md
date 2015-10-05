@@ -8,7 +8,7 @@ Here the services are categorized by Orbeon Functionallity and Links.
 * [Save Form Definition in Orbeon Builder] (Save-Form-Definition-in-Orbeon-Builder)
 * [Publish Form Definition in Orbeon Builder] (Publish-Form-Definition-in-Orbeon-Builder)
 * [New Form with one draft] (New-Form-with-one-draft)
-* [New Form with more than one draft] (Access-New-Form-page-with-more-than-one-draft)
+* [New Form with more than one draft] (New-Form-with-more-than-one-draft)
 * [Edit Form] (Access-Edit-Form-Page)
 * [Edit Form with Autosave] (Access-Edit-Form-Page-with-autosave)
 * [Attach Customized PDF in Orbeon Builder] (Attach-Customized-PDF-in-Orbeon-Builder)
