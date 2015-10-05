@@ -17,7 +17,7 @@ Orbeon request body (generic Summary -without search-):
 	<lang>en</lang>
 </search>
 ```
-Orbeon request body with search by application:
+Orbeon request body (Summary with search by application):
 ```xml
 <search>
     <query />
