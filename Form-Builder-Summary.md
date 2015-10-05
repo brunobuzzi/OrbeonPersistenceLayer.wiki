@@ -1,7 +1,7 @@
 ![](https://processmetamodel.files.wordpress.com/2015/10/builder-summary.jpg)
-Access to **http://myIpAddress:port/orbeon/fr/orbeon/builder/summary** the following service is called:<br>
+Access to **http://myIpAddress:port/orbeon/fr/orbeon/builder/summary** <br>
 This page display all available form definitions for the current user.
-<br><br>
+
 ![](https://processmetamodel.files.wordpress.com/2015/08/builder-summary.jpg)
 Orbeon request body (generic Summary -without search-):
 ```xml
