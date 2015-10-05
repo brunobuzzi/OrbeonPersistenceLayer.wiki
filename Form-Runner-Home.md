@@ -1,3 +1,4 @@
+![](https://processmetamodel.files.wordpress.com/2015/10/form-runner.jpg)
 When access to **http:/myIpAddress:port/orbeon/fr/** the following Service is called: <br>
 **Service Type: get<br>**
 **Servide Output: application/xml<br>**
