@@ -10,7 +10,7 @@ Here the services are categorized by Orbeon Functionallity and Links.
 * [New Form with one draft] (New-Form-with-one-draft)
 * [New Form with more than one draft] (New-Form-with-more-than-one-draft)
 * [Edit Form] (Edit-Form)
-* [Edit Form with Autosave] (Edit-Form-with-autosave)
+* [Edit Form with Autosave] (Edit-Form-with-autosave)<br>
 (coming soon)* [Attach Customized PDF in Orbeon Builder] (Attach-Customized-PDF-in-Orbeon-Builder)
 (coming soon)* [Attach a file in Orbeon Builder] (Attach-a-file-in-Orbeon-Builder)
 (coming soon)* [Attach a file to a Form] (Attach-a-file-to-a-Form)
