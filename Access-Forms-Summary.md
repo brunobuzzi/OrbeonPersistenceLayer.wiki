@@ -1,6 +1,6 @@
 ![](https://processmetamodel.files.wordpress.com/2015/10/form-summary.jpg)
 Access to **http://myIpAddress:port/orbeon/fr/{app}/{form-name}/summary** <br>
-This page display all form instances of a give form definition and application.
+This page display all form instances of a give application {app} and form definition {form-name}.
 ![](https://processmetamodel.files.wordpress.com/2015/08/form-summary1.jpg)
 Orbeon Input in request body (generic Summary without search):
 ```xml
