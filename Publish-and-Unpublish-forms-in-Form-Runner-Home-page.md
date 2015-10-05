@@ -1,4 +1,4 @@
-![](https://processmetamodel.files.wordpress.com/2015/10/publish-form-runner.jpg]
+![](https://processmetamodel.files.wordpress.com/2015/10/publish-form-runner.jpg)
 When Publish or Unpublish a Form Definition from **http://myIpAddress:port/orbeon/fr/** the following Service is called: <br>
 **Service Type: put<br>**
 **Service Path: /crud/{app}/{form-name}/form/form.xhtml<br>**
