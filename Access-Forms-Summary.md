@@ -5,7 +5,6 @@ When access to **http://myIpAddress:port/orbeon/fr/{app}/{form-name}/summary** t
 ![](https://processmetamodel.files.wordpress.com/2015/08/form-summary1.jpg)
 Orbeon Input in request body (generic Summary without search):
 ```xml
-<?xml version="1.0" encoding="UTF-8"?>
 <search>
 	<query/>
 	<query control="input" html-label="false" match="substring" name="completeName" path="section-1[1]/completeName[1]" search-field="true" summary-field="true" type="xs:string"/>
@@ -16,7 +15,6 @@ Orbeon Input in request body (generic Summary without search):
 ```
 Orbeon Input in request body (Summary with field search):
 ```xml
-<?xml version="1.0" encoding="UTF-8"?>
 <search>
 	<query/>
 	<query control="input" html-label="false" match="substring" name="nombre" path="section-1[1]/nombre[1]" search-field="true" summary-field="true" type="xs:string">
