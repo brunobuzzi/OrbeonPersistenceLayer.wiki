@@ -11,7 +11,7 @@ mkdir orbeonAttachments/definitions/published
 ```
 To migrate an application named 'myApp' and the form defitition named 'myFirstForm' execute the following:
 ```smalltalk
-OrbeonApiConfiguration default baseAttachmentPath: '/orbeonAttachments/'
+OrbeonApiConfiguration default baseAttachmentPath: '/orbeonAttachments/'.
 (OrbeonMySQLMigrator forApplicationNamed: 'myApp') migrateFormDefinitionNamed: 'myFirstForm'.
 ```
 **MySql and GemStone/S on different hosts<br>**
@@ -26,7 +26,7 @@ mkdir orbeonAttachments/definitions/published
 ```
 To migrate an application named 'myApp' and the form defitition named 'myFirstForm' execute the following:
 ```smalltalk
-OrbeonApiConfiguration default baseAttachmentPath: '/orbeonAttachments/'
+OrbeonApiConfiguration default baseAttachmentPath: '/orbeonAttachments/'.
 (OrbeonMySQLMigrator forApplicationNamed: 'myApp') migrateFormDefinitionNamed: 'myFirstForm'.
 ```
 Copy the directory structure from MySql host to GemStone/S host.<br><br>
