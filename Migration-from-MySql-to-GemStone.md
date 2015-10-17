@@ -15,6 +15,7 @@ To migrate an application named 'myApp' and the form defitition named 'myFirstFo
 OrbeonApiConfiguration default baseAttachmentPath: '/orbeonAttachments/'.
 (OrbeonMySQLMigrator forApplicationNamed: 'myApp') migrateFormDefinitionNamed: 'myFirstForm'.
 ```
+Copy all files in orbeonAttachments/definitions/saved to orbeonAttachments/definitions/published.<br>
 **MySql and GemStone/S on different hosts<br>**
 Clone the file structure of GemStone/S host in the MySql host:<br>
 ```bash
@@ -33,6 +34,7 @@ OrbeonApiConfiguration default baseAttachmentPath: '/orbeonAttachments/'.
 ```
 Copy the directory structure from MySql host to GemStone/S host.<br><br>
 **Note**<br>
+Copy all files in orbeonAttachments/definitions/saved to orbeonAttachments/definitions/published.<br>
 It is possible that MySql does not have permissions to dump the attachments to the configured path to avoid this:<br>
 MySql on Centos (for more information search Enhanced Security system SELinux)<br>
 ```bash
