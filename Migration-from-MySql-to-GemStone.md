@@ -6,6 +6,7 @@ mkdir orbeonAttachments
 mkdir orbeonAttachments/temp
 mkdir orbeonAttachments/drafts
 mkdir orbeonAttachments/instances
+mkdir orbeonAttachments/definitions
 mkdir orbeonAttachments/definitions/saved
 mkdir orbeonAttachments/definitions/published
 ```
@@ -21,6 +22,7 @@ mkdir orbeonAttachments
 mkdir orbeonAttachments/temp
 mk dir orbeonAttachments/drafts
 mkdir orbeonAttachments/instances
+mkdir orbeonAttachments/definitions
 mkdir orbeonAttachments/definitions/saved
 mkdir orbeonAttachments/definitions/published
 ```
