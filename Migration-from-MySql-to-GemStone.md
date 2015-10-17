@@ -2,12 +2,12 @@ It is possible to migrate all forms stored in MySql to GemStone/S in this sectio
 **MySql and GemStone/S on the same host<br>**
 Create the file structure to store attachments, for example:<br>
 ```bash
-mk dir orbeonAttachments
-mk dir orbeonAttachments/temp
-mk dir orbeonAttachments/drafts
-mk dir orbeonAttachments/instances
-mk dir orbeonAttachments/definitions/saved
-mk dir orbeonAttachments/definitions/published
+mkdir orbeonAttachments
+mkdir orbeonAttachments/temp
+mkdir orbeonAttachments/drafts
+mkdir orbeonAttachments/instances
+mkdir orbeonAttachments/definitions/saved
+mkdir orbeonAttachments/definitions/published
 ```
 To migrate an application named 'myApp' and the form defitition named 'myFirstForm' execute the following:
 ```smalltalk
@@ -17,12 +17,12 @@ OrbeonApiConfiguration default baseAttachmentPath: '/orbeonAttachments/'
 **MySql and GemStone/S on different hosts<br>**
 Clone the file structure of GemStone/S host in the MySql host:<br>
 ```bash
-mk dir orbeonAttachments
-mk dir orbeonAttachments/temp
+mkdir orbeonAttachments
+mkdir orbeonAttachments/temp
 mk dir orbeonAttachments/drafts
-mk dir orbeonAttachments/instances
-mk dir orbeonAttachments/definitions/saved
-mk dir orbeonAttachments/definitions/published
+mkdir orbeonAttachments/instances
+mkdir orbeonAttachments/definitions/saved
+mkdir orbeonAttachments/definitions/published
 ```
 To migrate an application named 'myApp' and the form defitition named 'myFirstForm' execute the following:
 ```smalltalk
