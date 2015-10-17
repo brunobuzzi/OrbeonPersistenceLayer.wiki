@@ -20,7 +20,7 @@ Clone the file structure of GemStone/S host in the MySql host:<br>
 ```bash
 mkdir orbeonAttachments
 mkdir orbeonAttachments/temp
-mk dir orbeonAttachments/drafts
+mkdir orbeonAttachments/drafts
 mkdir orbeonAttachments/instances
 mkdir orbeonAttachments/definitions
 mkdir orbeonAttachments/definitions/saved
